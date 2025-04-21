@@ -1,3 +1,9 @@
 # 特殊配置文件<br>
 1. curios-modifiers.toml文件内的WhetherOrNotCuriosUseArmorModifiers，启用后将饰品使用盔甲的modifier（默认启用）<br>
 2. weapon-modifiers.toml文件内的WhetherOrNotCuriosUseArmorModifiers，启用后武器将使用工具的modifier（默认启用）<br>
+# 标准配置文件<br>
+1. NAMES为名字，本地化的会用到，建议使用小写英文<br>
+2. WEIGHTS为权重，也是出现占比<br>
+3. ATTRIBUTES为属性，多个属性需要用英文分号相隔<br>
+4. AMOUNTS为数值，需要和ATTRIBUTES数量一致，拥有多个属性的modifier的数值需要用英文分号相隔<br>
+5. OPERATIONS_IDS为数值算法规则，0，1，2分别是增加、基于基础、基于全部，0主要是击退抗性会用上，击退抗性只能按固定数值增加减少
