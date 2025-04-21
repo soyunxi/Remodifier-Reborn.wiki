@@ -1,0 +1,9 @@
+1. 使用文件名作为名字<br>
+2. type为可应用类型，curios对应饰品；armor对应装备；tool对应工具，武器；shield对应盾牌；bow对应弓和弩，weapon对应武器<br>
+3. weight为权重<br>
+4. attributes为属性<br>
+5. amounts为数值<br>
+6. operationId为属性计算方式<br>
+7. rarity为稀有度（暂无用）<br>
+8. whitelist为白名单，支持物品id，标签，模组<br>
+9. blacklist为黑名单，支持物品id，标签，模组，在同时拥有白名单和黑名单的时候将无视黑名单<br>
