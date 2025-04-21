@@ -1,5 +1,5 @@
 Welcome to the Remodifier-Reborn wiki!
-'''# 文件格式
+```# 文件格式
 .minecraft<br>
 &emsp;config<br>
 &emsp;&emsp;remodifier<br>
@@ -17,4 +17,4 @@ Welcome to the Remodifier-Reborn wiki!
 &emsp;&emsp;&emsp;&emsp;&emsp;qualities(暂未实现)<br>
 &emsp;&emsp;&emsp;&emsp;套装配置文件.json(命名没有格式)<br>
 &emsp;&emsp;&emsp;config.toml(mod主配置文件)<br>
-&emsp;&emsp;&emsp;reforge.toml(重铸材料配置文件)'''
+&emsp;&emsp;&emsp;reforge.toml(重铸材料配置文件)```
