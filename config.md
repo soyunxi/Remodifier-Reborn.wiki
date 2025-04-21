@@ -1,3 +1,3 @@
-qualitySubstituteModifier：暂未实现
-CrashTheGameIfConfigHasErrors：启用后如果配置文件出现错误则会在启动阶段崩溃
-ShouldGenerateViolentJson：实用后将会在json\modifiers和json\qualities两个文件夹下各生成一个violent.json（实例文件）
+qualitySubstituteModifier：暂未实现<br>
+CrashTheGameIfConfigHasErrors：启用后如果配置文件出现错误则会在启动阶段崩溃<br>
+ShouldGenerateViolentJson：实用后将会在json\modifiers和json\qualities两个文件夹下各生成一个violent.json（实例文件）<br>
